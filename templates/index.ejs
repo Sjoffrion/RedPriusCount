@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Red Prius Count</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Share+Tech&display=swap"
+      rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+  </head>
+
+  <body>
+    <nav>
+      <a id="title" href="/">Red Prius Count</a>
+      <div class="links">
+        <a href="/gallery">Gallery</a>
+        <a href="/about">About</a>
+        <a href="/submit"> + Submit</a>
+      </div>
+    </nav>
+
+    <div class="header">Red Prius Count</div>
+    <div class="descript">
+      Ever thought about how many <strong class="prius">red prii</strong> are
+      out there?<br>
+      So have we.
+    </div>
+    <br>
+    <div class="example"><%- landImg %></div>
+    <br>
+
+    <div class="report">
+      <a href="/submit"> Submit a Sighting +</a>
+    </div>
+
+    <div class="row">
+      <div class="stat">
+        <%-numberPrii%> <br>
+        Red Prii in Gallery
+      </div>
+      <div class="stat">Infinite to discover!</div>
+      <div class="stat">
+        <%-gas%> <br>
+        Gas Price<br>
+        in US
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,201 @@
+.gallery {
+  width: 100%;
+  height: 200px;
+  /* overflow: hidden; */
+  object-fit: cover;
+  border-radius: 16px 16px 0px 0px;
+}
+html {
+  padding: 0px;
+  margin-top: 0px;
+  margin: 0px;
+}
+body {
+  padding: 0px;
+  margin-top: 0px;
+  margin: 0px;
+  background-color: rgb(255, 232, 225);
+}
+nav {
+  font-family: "Lucida Console";
+  align-items: center;
+  text-decoration: none;
+  color: white;
+  display: flex;
+  margin: 0px;
+  padding-left: 10px;
+  padding-right: 10px;
+  width: 100%;
+  padding: 5px;
+  height: 60px;
+  background-color: rgb(156, 9, 9);
+  position: fixed;
+  justify-content: space-between;
+}
+.header {
+  margin-left: 30px;
+  margin-right: 30px;
+  color: rgb(156, 9, 9);
+  font-family: "Lucida Console";
+  font-size: 35px;
+  padding-top: 90px;
+  text-align: center;
+  padding-bottom: 5px;
+  /* margin-bottom: -15px; */
+  border-bottom: 2px solid rgb(156, 9, 9);
+}
+.descript {
+  margin-top: 30px;
+  color: rgb(200, 127, 105);
+  font-family: "Lucida Console";
+  font-size: 25px;
+  text-align: center;
+}
+.example {
+  display: flex;
+  justify-content: center;
+}
+.report {
+  align-items: center;
+  margin: auto;
+  font-family: "Lucida Console";
+  font-size: 20px;
+  text-align: center;
+  color: white;
+  background-color: rgb(156, 9, 9);
+  display: flex;
+  justify-content: center;
+  width: 30%;
+  padding: 5px;
+  height: 60px;
+  border-radius: 16px;
+}
+.prius {
+  color: rgb(156, 9, 9);
+}
+a:visited,
+a:link {
+  color: white;
+}
+#title {
+  font-family: "Bitcount Grid Double", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin-left: 10px;
+  font-size: 35px;
+}
+.links {
+  font-size: 15px;
+}
+a {
+  text-decoration: none;
+  margin-right: 15px;
+}
+.row {
+  width: 90%;
+  height: 20%;
+  padding: 2%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 0 auto;
+}
+.card {
+  margin-right: 2%;
+  width: 30%;
+  height: 275px;
+  text-align: center;
+  border-radius: 16px;
+  background-color: white;
+  box-shadow: 5px 5px 2.5px lightgray;
+}
+
+.stat {
+  margin-right: 2%;
+  margin-top: 2%;
+  font-size: 35px;
+  align-items: center;
+  font-family: "Lucida Console";
+  width: 350px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  height: 200px;
+  text-align: center;
+  border-radius: 16px;
+  background-color: rgb(200, 127, 105);
+  box-shadow: 5px 5px 2.5px lightgray;
+}
+.form {
+  color: white;
+  border-radius: 16px;
+  align-items: center;
+  margin: auto;
+  font-family: "Lucida Console";
+  font-size: 20px;
+  text-align: center;
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+}
+.section {
+  margin-bottom: 10px;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 16px;
+  color: white;
+  background-color: rgb(200, 127, 105);
+  align-items: center;
+  font-family: "Lucida Console";
+  font-size: 20px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+}
+.special {
+  font-size: 40px;
+}
+.but {
+  width: 300px;
+  height: 50px;
+  background-color: rgb(156, 9, 9);
+  color: white;
+  border-radius: 16px;
+
+  font-family: "Lucida Console";
+  font-size: 20px;
+  text-align: center;
+}
+.buttons {
+  margin: auto;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+.blurb {
+  text-indent: 40px;
+  font-family: "Lucida Console";
+  font-size: 15px;
+  line-height: 1.5;
+}
+.fun {
+  margin-top: 80px;
+
+  border-radius: 16px;
+  margin: 20px;
+  background-color: rgb(255, 244, 241);
+  padding: 20px;
+}
+.titles {
+  margin-bottom: 15px;
+  border-bottom: 1px solid rgb(156, 9, 9);
+  font-family: "Lucida Console";
+  font-size: 25px;
+  color: rgb(156, 9, 9);
+}
+#insta {
+  color: rgb(156, 9, 9);
+  font-family: "Lucida Console";
+  font-size: 15px;
+  color: rgb(156, 9, 9);
+}

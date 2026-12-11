@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Red Prius Count</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Share+Tech&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+  <nav>
+    <a id="title" href="/">Red Prius Count</a>
+    <div class="links">
+      <a href="/gallery">Gallery</a>
+      <a href="/about">About</a>
+      <a href="/submit"> + Submit</a>
+    </div>
+  </nav>
+
+  <div class="header">
+    Submit a Sighting
+  </div>
+
+  
+    <form action="/submit" method="post"
+      onsubmit="return confirm('Are you sure you want to submit your sighting?\n You will not be able to change your sighting once submitted.')"
+      enctype="multipart/form-data">
+      
+      <div class="form">
+      <div class="section">
+        <label>Title <br>
+          <input type="text" name="title" required></label>
+      </div>
+
+      <div class="section">
+        <label>
+          Description: <br>
+          <textarea rows="5" cols="80" name="description"></textarea>
+        </label>
+      </div>
+
+      <div class="section">
+        <label>
+          Photo File:
+          <input type="file" name="photo" accept=".jpg,.jpeg" required>
+        </label>
+      </div>
+
+  </div>
+  <br>
+  <div class="buttons">
+    <input type="submit" class="but" value="Submit Sighting">
+    <input type="reset" class="but">
+  </div>
+  </form>
+</body>
+
+</html>
